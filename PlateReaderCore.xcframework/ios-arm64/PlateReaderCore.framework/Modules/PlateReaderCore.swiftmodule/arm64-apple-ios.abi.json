@@ -1,0 +1,766 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "PlateReaderCore",
+    "printedName": "PlateReaderCore",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Vision",
+        "printedName": "Vision",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreML",
+        "printedName": "CoreML",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PlateReaderError",
+        "printedName": "PlateReaderError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "notInitialized",
+            "printedName": "notInitialized",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlateReaderCore.PlateReaderError.Type) -> PlateReaderCore.PlateReaderError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlateReaderError",
+                    "printedName": "PlateReaderCore.PlateReaderError",
+                    "usr": "s:15PlateReaderCore0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlateReaderCore.PlateReaderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlateReaderError",
+                        "printedName": "PlateReaderCore.PlateReaderError",
+                        "usr": "s:15PlateReaderCore0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:15PlateReaderCore0aB5ErrorO14notInitializedyA2CmF",
+            "mangledName": "$s15PlateReaderCore0aB5ErrorO14notInitializedyA2CmF",
+            "moduleName": "PlateReaderCore"
+          },
+          {
+            "kind": "Var",
+            "name": "invalidLicense",
+            "printedName": "invalidLicense",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlateReaderCore.PlateReaderError.Type) -> PlateReaderCore.PlateReaderError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlateReaderError",
+                    "printedName": "PlateReaderCore.PlateReaderError",
+                    "usr": "s:15PlateReaderCore0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlateReaderCore.PlateReaderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlateReaderError",
+                        "printedName": "PlateReaderCore.PlateReaderError",
+                        "usr": "s:15PlateReaderCore0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:15PlateReaderCore0aB5ErrorO14invalidLicenseyA2CmF",
+            "mangledName": "$s15PlateReaderCore0aB5ErrorO14invalidLicenseyA2CmF",
+            "moduleName": "PlateReaderCore"
+          },
+          {
+            "kind": "Var",
+            "name": "networkError",
+            "printedName": "networkError",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PlateReaderCore.PlateReaderError.Type) -> PlateReaderCore.PlateReaderError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlateReaderError",
+                    "printedName": "PlateReaderCore.PlateReaderError",
+                    "usr": "s:15PlateReaderCore0aB5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PlateReaderCore.PlateReaderError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PlateReaderError",
+                        "printedName": "PlateReaderCore.PlateReaderError",
+                        "usr": "s:15PlateReaderCore0aB5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:15PlateReaderCore0aB5ErrorO07networkD0yA2CmF",
+            "mangledName": "$s15PlateReaderCore0aB5ErrorO07networkD0yA2CmF",
+            "moduleName": "PlateReaderCore"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PlateReaderError",
+                "printedName": "PlateReaderCore.PlateReaderError",
+                "usr": "s:15PlateReaderCore0aB5ErrorO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PlateReaderError",
+                "printedName": "PlateReaderCore.PlateReaderError",
+                "usr": "s:15PlateReaderCore0aB5ErrorO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15PlateReaderCore0aB5ErrorO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s15PlateReaderCore0aB5ErrorO2eeoiySbAC_ACtFZ",
+            "moduleName": "PlateReaderCore",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15PlateReaderCore0aB5ErrorO9hashValueSivp",
+            "mangledName": "$s15PlateReaderCore0aB5ErrorO9hashValueSivp",
+            "moduleName": "PlateReaderCore",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15PlateReaderCore0aB5ErrorO9hashValueSivg",
+                "mangledName": "$s15PlateReaderCore0aB5ErrorO9hashValueSivg",
+                "moduleName": "PlateReaderCore",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15PlateReaderCore0aB5ErrorO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s15PlateReaderCore0aB5ErrorO4hash4intoys6HasherVz_tF",
+            "moduleName": "PlateReaderCore",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:15PlateReaderCore0aB5ErrorO",
+        "mangledName": "$s15PlateReaderCore0aB5ErrorO",
+        "moduleName": "PlateReaderCore",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PlateReaderSDK",
+        "printedName": "PlateReaderSDK",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PlateReaderSDK",
+                "printedName": "PlateReaderCore.PlateReaderSDK",
+                "usr": "s:15PlateReaderCore0aB3SDKC"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15PlateReaderCore0aB3SDKC6sharedACvpZ",
+            "mangledName": "$s15PlateReaderCore0aB3SDKC6sharedACvpZ",
+            "moduleName": "PlateReaderCore",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PlateReaderSDK",
+                    "printedName": "PlateReaderCore.PlateReaderSDK",
+                    "usr": "s:15PlateReaderCore0aB3SDKC"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15PlateReaderCore0aB3SDKC6sharedACvgZ",
+                "mangledName": "$s15PlateReaderCore0aB3SDKC6sharedACvgZ",
+                "moduleName": "PlateReaderCore",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isReady",
+            "printedName": "isReady",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15PlateReaderCore0aB3SDKC7isReadySbvp",
+            "mangledName": "$s15PlateReaderCore0aB3SDKC7isReadySbvp",
+            "moduleName": "PlateReaderCore",
+            "declAttributes": [
+              "Final",
+              "ProjectedValueProperty",
+              "SetterAccess",
+              "AccessControl",
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15PlateReaderCore0aB3SDKC7isReadySbvg",
+                "mangledName": "$s15PlateReaderCore0aB3SDKC7isReadySbvg",
+                "moduleName": "PlateReaderCore",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "$isReady",
+            "printedName": "$isReady",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Publisher",
+                "printedName": "Combine.Published<Swift.Bool>.Publisher",
+                "usr": "s:7Combine9PublishedV9PublisherV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:15PlateReaderCore0aB3SDKC8$isReady7Combine9PublishedV9PublisherVySb_Gvp",
+            "mangledName": "$s15PlateReaderCore0aB3SDKC8$isReady7Combine9PublishedV9PublisherVySb_Gvp",
+            "moduleName": "PlateReaderCore",
+            "implicit": true,
+            "declAttributes": [
+              "Final"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Publisher",
+                    "printedName": "Combine.Published<Swift.Bool>.Publisher",
+                    "usr": "s:7Combine9PublishedV9PublisherV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:15PlateReaderCore0aB3SDKC8$isReady7Combine9PublishedV9PublisherVySb_Gvg",
+                "mangledName": "$s15PlateReaderCore0aB3SDKC8$isReady7Combine9PublishedV9PublisherVySb_Gvg",
+                "moduleName": "PlateReaderCore",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "initialize",
+            "printedName": "initialize(apiKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15PlateReaderCore0aB3SDKC10initialize6apiKeyySS_tYaKF",
+            "mangledName": "$s15PlateReaderCore0aB3SDKC10initialize6apiKeyySS_tYaKF",
+            "moduleName": "PlateReaderCore",
+            "declAttributes": [
+              "Nonisolated",
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "makeScannerView",
+            "printedName": "makeScannerView(detectedPlate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:15PlateReaderCore0aB3SDKC15makeScannerView08detectedA0Qr7SwiftUI7BindingVySSG_tKF",
+            "mangledName": "$s15PlateReaderCore0aB3SDKC15makeScannerView08detectedA0Qr7SwiftUI7BindingVySSG_tKF",
+            "moduleName": "PlateReaderCore",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:15PlateReaderCore0aB3SDKC",
+        "mangledName": "$s15PlateReaderCore0aB3SDKC",
+        "moduleName": "PlateReaderCore",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ObservableObject",
+            "printedName": "ObservableObject",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ObjectWillChangePublisher",
+                "printedName": "ObjectWillChangePublisher",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ObservableObjectPublisher",
+                    "printedName": "Combine.ObservableObjectPublisher",
+                    "usr": "s:7Combine25ObservableObjectPublisherC"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7Combine16ObservableObjectP",
+            "mangledName": "$s7Combine16ObservableObjectP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore"
+      },
+      {
+        "kind": "Import",
+        "name": "CoreML",
+        "printedName": "CoreML",
+        "declKind": "Import",
+        "moduleName": "PlateReaderCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/CameraView.swift",
+      "kind": "StringLiteral",
+      "offset": 356,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/CameraView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 397,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/CameraView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 445,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/CameraView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 489,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/CameraView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8583,
+      "length": 2,
+      "value": "22"
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/CameraView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8615,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/LicensePlateDetector.swift",
+      "kind": "StringLiteral",
+      "offset": 1129,
+      "length": 28,
+      "value": "\"com.plateReader.processing\""
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/LicensePlateDetector.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1287,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/LicensePlateDetector.swift",
+      "kind": "FloatLiteral",
+      "offset": 1382,
+      "length": 3,
+      "value": "0.3"
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/PlateReaderCore\/PlateReaderCore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 457,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Desktop\/Me\/Hubly\/PlateReaderCore\/SubscriptionValidator.swift",
+      "kind": "StringLiteral",
+      "offset": 385,
+      "length": 68,
+      "value": "\"https:\/\/ggxcgukmyjguemdppnrr.supabase.co\/functions\/v1\/validate-sdk\""
+    },
+    {
+      "filePath": "\/Users\/ahmedsallam\/Library\/Developer\/Xcode\/DerivedData\/PlateReaderCore-eljxdzrkmelujqhdvsbcbrcgjlhw\/Build\/Intermediates.noindex\/ArchiveIntermediates\/PlateReaderCore\/IntermediateBuildFilesPath\/PlateReaderCore.build\/Release-iphoneos\/PlateReaderCore.build\/DerivedSources\/CoreMLGenerated\/PlateNumber\/PlateNumber.swift",
+      "kind": "Array",
+      "offset": 659,
+      "length": 48,
+      "value": "[\"image\", \"iouThreshold\", \"confidenceThreshold\"]"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2 effective-5.10 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)
+// swift-module-flags: -target arm64-apple-ios17.6 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PlateReaderCore
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2
+import AVFoundation
+import Combine
+import CoreML
+import Foundation
+import Swift
+import SwiftUI
+import UIKit
+import Vision
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+
+public enum PlateReaderError : Swift.Error {
+  case notInitialized
+  case invalidLicense
+  case networkError
+  public static func == (a: PlateReaderCore.PlateReaderError, b: PlateReaderCore.PlateReaderError) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+@_hasMissingDesignatedInitializers final public class PlateReaderSDK : Foundation.ObservableObject {
+  public static let shared: PlateReaderCore.PlateReaderSDK
+  @Combine.Published @_projectedValueProperty($isReady) final public var isReady: Swift.Bool {
+    get
+  }
+  final public var $isReady: Combine.Published<Swift.Bool>.Publisher {
+    get
+  }
+  #if compiler(>=5.3) && $AsyncExecutionBehaviorAttributes
+  final nonisolated(nonsending) public func initialize(apiKey: Swift.String) async throws
+  #endif
+  @_Concurrency.MainActor final public func makeScannerView(detectedPlate: SwiftUICore.Binding<Swift.String>) throws -> some SwiftUICore.View
+  
+  public typealias ObjectWillChangePublisher = Combine.ObservableObjectPublisher
+  @objc deinit
+}
+extension PlateReaderCore.PlateReaderError : Swift.Equatable {}
+extension PlateReaderCore.PlateReaderError : Swift.Hashable {}

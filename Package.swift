@@ -17,8 +17,8 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
             name: "PlateReaderSDK",
-            url: "https://github.com/ahmedsallamdd/PlateReaderSDK/releases/download/1.0.3/PlateReaderCore.xcframework.zip",
-            checksum: "02e0e258530bf981597c1dc7327a9a3af4a3437898e62740bfec96c1e0fd1788"
+            url: "https://github.com/ahmedsallamdd/PlateReaderSDK/releases/download/1.0.4/PlateReaderSDK.xcframework.zip",
+            checksum: "6e3ee60a46005bcd9cc3a25150db9396551f0b78aef9d298da075772ccde3ba9"
         ),
         .testTarget(
             name: "PlateReaderSDKTests",

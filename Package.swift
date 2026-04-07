@@ -18,7 +18,7 @@ let package = Package(
         .binaryTarget(
             name: "PlateReaderSDK",
             url: "https://github.com/ahmedsallamdd/PlateReaderSDK/releases/download/0.0.1/PlateReaderCore.xcframework.zip",
-            checksum: "ec574258b8e8ae9912d1d5f7c7f82d38c1db88763d6deee16dfe193949cce45b"
+            checksum: "02e0e258530bf981597c1dc7327a9a3af4a3437898e62740bfec96c1e0fd1788"
         ),
         .testTarget(
             name: "PlateReaderSDKTests",
